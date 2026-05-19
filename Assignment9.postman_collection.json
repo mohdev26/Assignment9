@@ -1,0 +1,291 @@
+{
+  "info": {
+    "_postman_id": "d89a35a5-4514-474a-a186-2ca32b151364",
+    "name": "Assignment9",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "53232209",
+    "_collection_link": "https://go.postman.co/collection/53232209-d89a35a5-4514-474a-a186-2ca32b151364?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "signup",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"mohamed\",\r\n  \"email\": \"m@gmail.com\",\r\n  \"password\": \"123456\",\r\n  \"phone\": \"01000000000\",\r\n  \"age\": 25\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/signup",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "signup"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "login",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"email\": \"m@gmail.com\",\r\n  \"password\": \"123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users/login",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get Logged User",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTBjMjI5MTU5YmNiYzBkOThhZmVjNTAiLCJpYXQiOjE3NzkxODM1NTMsImV4cCI6MTc3OTE4NzE1M30.nRJoNoVpeZqaba7Yv-wrUmqwTsFFDKZHS-WgnuzWxis",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update User",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTBjMjI5MTU5YmNiYzBkOThhZmVjNTAiLCJpYXQiOjE3NzkxODM1NTMsImV4cCI6MTc3OTE4NzE1M30.nRJoNoVpeZqaba7Yv-wrUmqwTsFFDKZHS-WgnuzWxis",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"mohamed ali\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "DELETE",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTBjMjI5MTU5YmNiYzBkOThhZmVjNTAiLCJpYXQiOjE3NzkxODM1NTMsImV4cCI6MTc3OTE4NzE1M30.nRJoNoVpeZqaba7Yv-wrUmqwTsFFDKZHS-WgnuzWxis",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"mohamed ali\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/users",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "users"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Create Note",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "POST",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTBjMjI5MTU5YmNiYzBkOThhZmVjNTAiLCJpYXQiOjE3NzkxODM1NTMsImV4cCI6MTc3OTE4NzE1M30.nRJoNoVpeZqaba7Yv-wrUmqwTsFFDKZHS-WgnuzWxis",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"First Note\",\r\n  \"content\": \"hello\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/notes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Update Note",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTBjMjI5MTU5YmNiYzBkOThhZmVjNTAiLCJpYXQiOjE3NzkxODM1NTMsImV4cCI6MTc3OTE4NzE1M30.nRJoNoVpeZqaba7Yv-wrUmqwTsFFDKZHS-WgnuzWxis",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Updated Note\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/notes/6a0c36dd59bcbc0d98afec52",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "6a0c36dd59bcbc0d98afec52"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Replace Note",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "PUT",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOiI2YTBjMjI5MTU5YmNiYzBkOThhZmVjNTAiLCJpYXQiOjE3NzkxODM1NTMsImV4cCI6MTc3OTE4NzE1M30.nRJoNoVpeZqaba7Yv-wrUmqwTsFFDKZHS-WgnuzWxis",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"title\": \"Replace\",\r\n  \"content\": \"new content\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/notes/replace/6a0c36dd59bcbc0d98afec52",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "notes",
+            "replace",
+            "6a0c36dd59bcbc0d98afec52"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
